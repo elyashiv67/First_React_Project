@@ -1,0 +1,6 @@
+tr,td{
+    border: black solid 1px;
+}
+tr:nth-child(even){
+    background: lightblue;
+}
