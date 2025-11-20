@@ -1,0 +1,75 @@
+.card {
+    background: #ffffff;
+    border-radius: 16px;
+    padding: 16px 20px;
+    margin: 12px;
+    box-shadow:
+            0 10px 30px rgba(0, 0, 0, 0.08),
+            0 1px 3px rgba(0, 0, 0, 0.06);
+    border: 1px solid rgba(0, 0, 0, 0.05);
+    height: 100%;
+    max-height: 160px;
+    max-width: 150px;
+    transition:
+            transform 0.18s ease-out,
+            box-shadow 0.18s ease-out,
+            border-color 0.18s ease-out,
+            background 0.18s ease-out;
+
+    cursor: pointer;
+}
+
+/* Hover effect */
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow:
+            0 14px 40px rgba(0, 0, 0, 0.12),
+            0 3px 6px rgba(0, 0, 0, 0.08);
+    border-color: rgba(59, 130, 246, 0.4); /* blue border hint */
+}
+
+/* Subtle active/pressed effect */
+.card:active {
+    transform: translateY(-1px) scale(0.98);
+}
+
+/* Reset list styling inside card */
+.card ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+/* Each line in the card */
+.card li {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-size: 0.95rem;
+    color: #111827;
+    padding: 4px 0;
+}
+
+/* Movie title (first li) */
+.card li:first-child {
+    font-weight: 700;
+    font-size: 1.05rem;
+    color: #0f172a;
+    margin-bottom: 4px;
+}
+
+/* Rating (second li) */
+.card li:nth-child(2) {
+    font-weight: 600;
+    color: #f97316; /* orange accent for rating */
+}
+
+/* Actors (third li) */
+.card li:last-child {
+    font-size: 0.9rem;
+    color: #4b5563;
+}
+
+/* Optional: subtle left border accent */
+.card {
+    border-left: 4px solid rgba(59, 130, 246, 0.7);
+    padding-left: 16px;
+}

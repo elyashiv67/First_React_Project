@@ -1,5 +1,5 @@
 import './App.css'
-import Screen from './Screen';
+import Screen from '../Screen/Screen.jsx';
 
 const data = [
     {movie: 'The Matrix'           , rating: 8.9 ,actors: ['Neo', 'Trinity', 'Morpheus']},

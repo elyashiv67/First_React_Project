@@ -1,5 +1,5 @@
 import "./Table.css"
-import Row from "./Row.jsx";
+import Row from "../Row/Row.jsx";
 function Table({data}) {
 return (
     <>
